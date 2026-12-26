@@ -1,0 +1,4 @@
+#EXTM3U
+#EXT-X-VERSION:3
+#EXT-X-STREAM-INF:BANDWIDTH=3000000,RESOLUTION=1280x720
+https://live-ssar-02.tonton.com.my/tv9/master.m3u8?bpkio_serviceid=6c0958d82a830a026ba9f8eeb79ede62&did=230fcae5-046b-95ac-ca3b-9a1e6a983ee0&dnt=0&ifatype=dpid&plt=web&ttd_uid2=A4AAAFM-hq0tyuX-SmSqJ9KvXam6lxc0CB0qjaLyP1552TukGzUMP0fTqPp5IPTynu2HxEce7Qf3N1lG2t03RIrxD6RxytMDZ7vRPyxiRI_PtB5pprVSWqu6Ut_kItVat2E_pwfwvlmooMfN6Xd150AP-w0AzRJuwb-E963sPKPji9wUcf6GnKFjjatEiLELPGVum7PZXJDjSlkSpmePJoGBEA&account=guest-web-v3-4802e611613c4a211cb23c7c7f933697-0152bee0f5c6835fc6759dc245b00746-cmxibb9670001zh5n8xn8noaf&ppid=57c37e1c5146d91fd9e899d1e7ec1e95&rdid=230fcae5-046b-95ac-ca3b-9a1e6a983ee0&is_lat=0&idtype=dpid&ssid=44496653-3c27-574e-a830-acf7a98e9ee9&exp=1798329025&ac=MY%2CUNKNOWN&hmac=0x92433c199cb49561075bc044fdb619a4e2c2deeb83d0dd15db5aee53ede86510
